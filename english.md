@@ -1,14 +1,3 @@
-# Games 好玩的游戏
-[总网页 https://www.crazygames.com/](https://www.crazygames.com/)
-
-[移动解谜 https://www.crazygames.com/game/growmi](https://www.crazygames.com/game/growmi)
-
-[躲避障碍 https://www.crazygames.com/game/space-waves](https://www.crazygames.com/game/space-waves)
-
-[方块人？ https://www.crazygames.com/game/bloxdhop-io](https://www.crazygames.com/game/bloxdhop-io)
-
-[赛车 https://www.crazygames.com/game/racing-limits](https://www.crazygames.com/game/racing-limits)
-
 # Passages 文章
 
 ## Acceptance of Myself - ears
@@ -63,6 +52,12 @@
 - **[Introduction]** As we all know, doing sports is important for us. Doing sports not only keeps us healthy, but also makes us happy. As for me, my favourite sport is running.
 - **[Me]** I had a special experience of running. Last year, I took part in an important running race. I felt confident before the race. But I fell down and hurt my legs on my way. I paid no attention to the pain and continued to run. With people cheering, I finally crossed the finishing line. I'm proud of myself. If possible, I will keep running in the future.
 - **[Summary]** In a word, sports play an important role in our life. From now on, let's do more exercises together.
+
+## Digital Technology Makes Life Easier - Two Opposite Sides
+
+- **[Introduction]** It's no secret that digital technology makes our lives easier. For example, social media can let us connect with others conveniently. What's more, online education helps us learn new things anytime, anywhere. They are really useful in our daily life.
+- **[Me]** As for me, I use the smartphone most all digital devices. There are many benefits. It allows me to stay in touch with others anytime and helps me search for information easily. However, if I don't control its use, it might distract me from important things and take up all my time.
+- **[Summary]** In a word, digital technology not only brings us convenience and fun, but also brings us some disadvantages. As teens, we must use digital devices wisely and properly.
 
 ## Getting Along With Others - Disagreement with Mom
 
@@ -189,6 +184,17 @@
 - **Earlier that year...  :  adv.** (倒叙引入故事背景)
 - **Then ... came  :  v.** (推进时间线，引出新变故)
 - **But ...  :  adv.** (触发情感、情节核心转折)
+
+# Games 好玩的游戏
+[总网页 https://www.crazygames.com/](https://www.crazygames.com/)
+
+[移动解谜 https://www.crazygames.com/game/growmi](https://www.crazygames.com/game/growmi)
+
+[躲避障碍 https://www.crazygames.com/game/space-waves](https://www.crazygames.com/game/space-waves)
+
+[方块人？ https://www.crazygames.com/game/bloxdhop-io](https://www.crazygames.com/game/bloxdhop-io)
+
+[赛车 https://www.crazygames.com/game/racing-limits](https://www.crazygames.com/game/racing-limits)
 
 <!-- # Image Memories 图片记忆
 ![competition-competitor | sign in-sign-up](./english_1.svg) -->
