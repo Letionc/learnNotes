@@ -20,7 +20,7 @@
 - **[Action]** It took us some time to go through the customs to enter Macau. After arriving, we took a taxi to our hotel and had a good rest for the night.
 - **[View]** On the second day, we visited a shopping mall famous for its artificial ceiling called "fake sky", also known as "rich people's sky". The fantastic view impressed us so much that we spent quite a long time enjoying it before returning to our hotel.
 - **[Action]** On the last day, we enjoyed a fancy breakfast and headed back to our hometown. 
-- **[Summary]** Overall, this trip brought me precious memories and valuable life experience. If you are interested, you can plan a trip there yourself!
+- **[Conclusion]** Overall, this trip brought me precious memories and valuable life experience. If you are interested, you can plan a trip there yourself!
 
 ## My Unhappy Experience - Failed English Exam
 
@@ -32,14 +32,14 @@
 
 - **[Me]** Hello, everyone. As a junior high student, I think a healthy life is very important. In the past, I had some bad habits. I often ate hamburgers and chips, and I seldom took exercise. So I felt tired and weak easily and sometimes caught a cold. Therefore, I decided to change.
 - **[Now]** Now, I try to keep fit every day. First, I do sports for 30 minutes every day, such as running or playing basketball. Second, I eat more vegetables and fruit instead of hamburgers. These good habits bring me many benefits. First, I'm full of energy and study better. Second, I seldom get sick and feel happy.
-- **[Summary]** These good habits help me keep healthy.
+- **[Conclusion]** These good habits help me keep healthy.
 
 ## A Healthy Diet - Habits and Advice
 
 - **[Introduction]** Good morning, everyone. It is important to eat healthily in our daily life. Let me tell you my eating habits and some advice.
 - **[Me]** My favorite food is beef and it tastes delicious in different ways. For my eating habits, I have eggs and milk for breakfast. I usually have beef, fish and vegetables for lunch and dinner.
 - **[Advice]** To be healthy, here is some advice for you. First of all, it's important to have a balanced diet. Second, drinking more water is better than soft drinks. Last but not least, you need to have three meals a day and eats on time.
-- **[Summary]** In a word, a healthy diet leads to a healthy life. Let's keep a healthy diet!
+- **[Conclusion]** In a word, a healthy diet leads to a healthy life. Let's keep a healthy diet!
 
 ## Balanced Fun - Novel Overdoze
 
@@ -51,41 +51,47 @@
 
 - **[Introduction]** As we all know, doing sports is important for us. Doing sports not only keeps us healthy, but also makes us happy. As for me, my favourite sport is running.
 - **[Me]** I had a special experience of running. Last year, I took part in an important running race. I felt confident before the race. But I fell down and hurt my legs on my way. I paid no attention to the pain and continued to run. With people cheering, I finally crossed the finishing line. I'm proud of myself. If possible, I will keep running in the future.
-- **[Summary]** In a word, sports play an important role in our life. From now on, let's do more exercises together.
+- **[Conclusion]** In a word, sports play an important role in our life. From now on, let's do more exercises together.
+
+## Following the School Rules - Presentation
+
+- **[Introduction]** Hello, everyone. Today I want to talk about our school rules. Our school has a series of rules and they are quite strict. However, school rules provide us with a friendly environment. School rules can also help us live safely and study well in the school.
+- **[Action]** Here are some important rules in our school. To begin with, we shouldn't bring smartphones or snacks to school. Also, we should listen carefully in class and respect teachers. In addition, we should finish homework and hand it in on time.
+- **[Conclusion]** To sum up, school rules play an important role in our daily life. I call on all students to follow the school rules. Thanks for listening!
 
 ## Digital Technology Makes Life Easier - Two Opposite Sides
 
 - **[Introduction]** It's no secret that digital technology makes our lives easier. For example, social media can let us connect with others conveniently. What's more, online education helps us learn new things anytime, anywhere. They are really useful in our daily life.
-- **[Me]** As for me, I use the smartphone most all digital devices. There are many benefits. It allows me to stay in touch with others anytime and helps me search for information easily. However, if I don't control its use, it might distract me from important things and take up all my time.
-- **[Summary]** In a word, digital technology not only brings us convenience and fun, but also brings us some disadvantages. As teens, we must use digital devices wisely and properly.
+- **[Me]** As for me, I use the smartphone most among all digital devices. There are many benefits. It allows me to stay in touch with others anytime and helps me search for information easily. However, if I don't control its use, it might distract me from important things and take up all my time.
+- **[Conclusion]** In a word, digital technology not only brings us convenience and fun, but also brings us some disadvantages. As teens, we must use digital devices wisely and properly.
 
 ## Getting Along With Others - Disagreement with Mom
 
 - **[Introduction]** Good morning, everyone! I'm Victor. There's no doubt that getting along well with others is important in our daily life. However, sometimes we may have problems with others. Today, I'd like to share with you my experience of getting along.
 - **[Talking]** Last month, I had a disagreement with my mom. She told me to stop playing with my phone and go to bed early. At that time, I was chatting with my best friend and felt very annoyed. I said something unkind to her and stormed into my room.
 - **[Action]** The next day, I regretted, but I didn't know how to say sorry. Later that night, my mom came in, sat beside me, and said she only want me to stay healthy. I also explained why I stayed up late. We both calmed down and apologized to each other.
-- **[Summary]** That moment taught me that understanding comes from listening, not just speaking. We should put ourselves in other people's shoes so that love can grow stronger in a family. Thanks for listening.
+- **[Conclusion]** That moment taught me that understanding comes from listening, not just speaking. We should put ourselves in other people's shoes so that love can grow stronger in a family. Thanks for listening.
 
 ## How To Be an Inventor - For Junior High Students
 
 - **[Introduction]** It's no secret that great inventions have changed our lives a lot. Among them, my favorite is Doubao, an AI tool. The reason why I like it best is that it is a good helper in my daily life.
 - **[Case]** In my opinion, great inventors are always curious about how things work. What's more, creativity is one of the most important qualities of them. Finally, They need to think widely and never give up.
 - **[Advice]** As students in junior high, I think we should learn our subject knowledge well. Besides, we can start by observing small things around us. Finally, practice is important. Try new things and try to turn them into reality.
-- **[Summary]** In a word, the future belongs to brave people with dreams. Let's have a deep curiosity about small things around us.
+- **[Conclusion]** In a word, the future belongs to brave people with dreams. Let's have a deep curiosity about small things around us.
 
 ## How To Be an Inventor - Longer Version
 
 - **[Introduction]** It's no secret that great inventions have changed our lives a lot. Among them, my favorite is the Internet. The reason why I like it best is that it makes working, playing and communicating much faster and better.
 - **[Case]** In my opinion, great inventors have curiosity, creativity and patience. First, they are always curious about how things work. What's more, they love to create something simple or amazing. Finally, they never give up and think in different ways.
 - **[Advice]** As junior high school students, I think we should learn our subject knowledge well. Besides, we can start by observing small things around us. Last but not least, practice matters. Try new things and try to turn our ideas into reality.
-- **[Summary]** All in all, the future belongs to brave people with dreams. Let's keep strong curiosity about small things around us.
+- **[Conclusion]** All in all, the future belongs to brave people with dreams. Let's keep strong curiosity about small things around us.
 
 ## Environment Protection - The Amazon Rainforest
 
 - **[Introduction]** The Amazon Rainforest is one of the biggest forests in the world. It is home to many animals and plants. People call it the "lungs of the Earth".
 - **[Now]** However, the Amazon faces big problems. Due to climate change, it is getting smaller year by year. People are cutting down trees for wood and to make space for farming. Pollution from factories is harmful to the water.
 - **[Advice]** To protect Amazon Rainforest, we must stop cutting down trees in it. What's more. it's nessesary to plant more trees. Last but not least, we can make laws to protect it.
-- **[Summary]** Let's work together to protect it. By joint efforts, we can protect it and keep it safe for the future.
+- **[Conclusion]** Let's work together to protect it. By joint efforts, we can protect it and keep it safe for the future.
 
 ## Places of Interest - Recommending Foshan
 
@@ -97,7 +103,7 @@
 
 - **[Introduction]** I'm happy to invite you to the coming school sports meeting. The school sports meeting will begin at 8 AM next Monday. And we will hold it on the playground in our school.
 - **[Recommanding]** You can take part in different kinds of sports in the meeting, such as running, swimming and so on. There are many benefits of sports. They are good for both our body and mind. First, sports give us joy. Second, sports make us healthy and fit. What's more, sports help us make more friends.
-- **[Summary]** The more exercise we do, the healthier we will be. Let's do more sports and have fun together.
+- **[Conclusion]** The more exercise we do, the healthier we will be. Let's do more sports and have fun together.
 
 # Words 词汇簿
 ## Daily 日常
