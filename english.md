@@ -86,6 +86,12 @@
 - **[Advice]** As junior high school students, I think we should learn our subject knowledge well. Besides, we can start by observing small things around us. Last but not least, practice matters. Try new things and try to turn our ideas into reality.
 - **[Conclusion]** All in all, the future belongs to brave people with dreams. Let's keep strong curiosity about small things around us.
 
+## Natural Disasters - Earthquakes
+
+- **[Introduction]** Among all natural disasters, earthquakes are the most scary ones for me. They break out without any warning and cause great damage. People may get hurt and even lose their lives. Besides, it is hard to rescue survivors because of broken roads and fallen buildings, 
+- **[Action]** We have two useful ways to protect ourselves during earthquakes. When we stay indoors, we should hide under desks and stay away from windows. If we are outside, we must run to open ground without tall buildings or trees
+- **[Conclusion]** In a word, life is priceless. I call on everyone to learn more about earthquakes and stay calm in danger. Let's try out best to protect ourselves and our loved ones.
+
 ## Environment Protection - The Amazon Rainforest
 
 - **[Introduction]** The Amazon Rainforest is one of the biggest forests in the world. It is home to many animals and plants. People call it the "lungs of the Earth".
